@@ -2,6 +2,8 @@
 
 Project web statis bertema **Meta Pixel Gun 3D (PG3D)** yang dipisahkan menjadi beberapa bagian terstruktur tanpa dependensi eksternal.
 
+**Pembuat:** Muhammad Rafli Setiawan (NIM: `03245005`)
+
 ## Struktur Folder
 
 ```text
