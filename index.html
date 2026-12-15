@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PG3D Meta Hub | Panduan Meta Pixel Gun 3D</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-cube" aria-hidden="true"></span>
+          PG3D META HUB
+        </a>
+
+        <nav>
+          <ul class="nav-links" id="nav-links">
+            <li><a href="index.html" class="active">Tier Meta</a></li>
+            <li><a href="pages/loadout.html">Loadout</a></li>
+            <li><a href="pages/tentang.html">Mekanik &amp; Struktur</a></li>
+            <li><a href="pages/kontak.html">Usul Senjata</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="btn-icon" id="theme-toggle">
+            Mode Terang
+          </button>
+          <button
+            type="button"
+            class="btn-icon menu-toggle"
+            id="menu-toggle"
+            aria-label="Buka menu navigasi"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <span class="badge">Pixel Gun 3D • Meta Guide</span>
+          <h1>
+            Daftar Senjata <span class="hero-highlight">Meta PG3D</span> &amp;
+            Sinergi 3-Cat Spam
+          </h1>
+          <p>
+            Referensi cepat senjata populer di setiap kategori slot, lengkap
+            dengan info tipe delay, gaya bermain, dan preset loadout untuk arena
+            kompetitif maupun casual.
+          </p>
+          <div class="hero-buttons">
+            <a href="#tier-list" class="btn btn-primary">Jelajahi Tier List</a>
+            <a href="pages/loadout.html" class="btn btn-outline">
+              Lihat Preset Loadout
+            </a>
+          </div>
+
+          <div class="stats-strip">
+            <div class="stat-box">
+              <div class="stat-value">6 Slot</div>
+              <div class="stat-label">Primary hingga Heavy</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">12 Senjata</div>
+              <div class="stat-label">Pilihan Meta Populer</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">2 Build</div>
+              <div class="stat-label">3-Cat Spam &amp; Casual</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tier-list">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Meta Senjata Per Kategori</h2>
+          </div>
+
+          <div class="controls-bar">
+            <div class="filter-group" role="group" aria-label="Filter slot senjata">
+              <button type="button" class="filter-btn active" data-slot="all">
+                Semua
+              </button>
+              <button type="button" class="filter-btn" data-slot="primary">
+                Primary
+              </button>
+              <button type="button" class="filter-btn" data-slot="backup">
+                Back Up
+              </button>
+              <button type="button" class="filter-btn" data-slot="melee">
+                Melee
+              </button>
+              <button type="button" class="filter-btn" data-slot="special">
+                Special
+              </button>
+              <button type="button" class="filter-btn" data-slot="sniper">
+                Sniper
+              </button>
+              <button type="button" class="filter-btn" data-slot="heavy">
+                Heavy
+              </button>
+            </div>
+
+            <input
+              type="search"
+              id="weapon-search"
+              class="search-input"
+              placeholder="Cari nama senjata atau delay..."
+              aria-label="Cari senjata"
+            />
+          </div>
+
+          <div class="grid" id="weapon-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 PG3D Meta Hub. Dibuat dengan struktur HTML, CSS &amp; JS terpisah.</p>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

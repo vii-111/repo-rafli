@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mekanik &amp; Struktur | PG3D Meta Hub</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="../index.html" class="brand">
+          <span class="brand-cube" aria-hidden="true"></span>
+          PG3D META HUB
+        </a>
+
+        <nav>
+          <ul class="nav-links" id="nav-links">
+            <li><a href="../index.html">Tier Meta</a></li>
+            <li><a href="loadout.html">Loadout</a></li>
+            <li><a href="tentang.html" class="active">Mekanik &amp; Struktur</a></li>
+            <li><a href="kontak.html">Usul Senjata</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="btn-icon" id="theme-toggle">
+            Mode Terang
+          </button>
+          <button
+            type="button"
+            class="btn-icon menu-toggle"
+            id="menu-toggle"
+            aria-label="Buka menu navigasi"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <span class="badge">Pengetahuan Inti</span>
+          <h1>Mekanik <span class="hero-highlight">Delay PG3D</span> &amp; Struktur Web</h1>
+          <p>
+            Memahami sistem delay senjata di Pixel Gun 3D sekaligus pembagian
+            bagian kode di dalam project web ini.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">1. Memahami Tipe Delay</h2>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <div class="card-top">
+                <span class="card-tag">Mekanik</span>
+                <span class="tier-badge">Penting</span>
+              </div>
+              <h3>No Delay</h3>
+              <p>
+                Senjata seperti <strong>Necklace of the Ice King</strong> atau
+                <strong>Poison Darts</strong> bisa dipakai di antara dua senjata
+                delay tanpa memicu animasi jeda.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-tag">Mekanik</span>
+                <span class="tier-badge tier-a">3-Cat</span>
+              </div>
+              <h3>Input &amp; Output Delay</h3>
+              <p>
+                Jika kamu berganti dari senjata <em>Output Delay</em> langsung ke
+                senjata <em>Input Delay</em>, akan muncul animasi jeda sebelum bisa
+                menembak.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-tag">Mekanik</span>
+                <span class="tier-badge">Heavy / Shotgun</span>
+              </div>
+              <h3>Fixed Delay</h3>
+              <p>
+                Selalu memiliki animasi pull-out tetap setiap kali senjata
+                dikeluarkan, cocok dipakai sebagai pembuka atau finisher.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">2. Pembagian Bagian Project</h2>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <span class="card-tag">index.html</span>
+              <h3>Halaman Utama (Tier Meta)</h3>
+              <p>
+                Menampilkan daftar senjata meta yang bisa difilter per slot dan
+                dicari berdasarkan nama atau tipe delay.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="card-tag">pages/</span>
+              <h3>Halaman Pendukung</h3>
+              <p>
+                Terdiri dari <strong>loadout.html</strong>,
+                <strong>tentang.html</strong>, dan <strong>kontak.html</strong>.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="card-tag">css/ &amp; js/</span>
+              <h3>Tema Voxel &amp; Data Terpisah</h3>
+              <p>
+                <strong>variables.css</strong> &amp; <strong>style.css</strong>
+                mengatur gaya cyber-arcade, sementara <strong>data.js</strong>
+                menyimpan data senjata terpisah dari <strong>main.js</strong>.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 PG3D Meta Hub. Dibuat dengan struktur HTML, CSS &amp; JS terpisah.</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>

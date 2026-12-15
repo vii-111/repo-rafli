@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loadout | PG3D Meta Hub</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="../index.html" class="brand">
+          <span class="brand-cube" aria-hidden="true"></span>
+          PG3D META HUB
+        </a>
+
+        <nav>
+          <ul class="nav-links" id="nav-links">
+            <li><a href="../index.html">Tier Meta</a></li>
+            <li><a href="loadout.html" class="active">Loadout</a></li>
+            <li><a href="tentang.html">Mekanik &amp; Struktur</a></li>
+            <li><a href="kontak.html">Usul Senjata</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="btn-icon" id="theme-toggle">
+            Mode Terang
+          </button>
+          <button
+            type="button"
+            class="btn-icon menu-toggle"
+            id="menu-toggle"
+            aria-label="Buka menu navigasi"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <span class="badge">Build &amp; Kombinasi</span>
+          <h1>Preset <span class="hero-highlight">Loadout Meta</span></h1>
+          <p>
+            Pilih gaya bermain di bawah untuk melihat susunan 6 slot senjata
+            yang saling melengkapi tanpa tabrakan delay yang merugikan.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="controls-bar">
+            <div class="filter-group" role="group" aria-label="Pilih preset loadout">
+              <button
+                type="button"
+                class="filter-btn active"
+                data-preset="catspam"
+              >
+                3-Cat Spam (Anti-Delay)
+              </button>
+              <button type="button" class="filter-btn" data-preset="casual">
+                Casual / Area Control
+              </button>
+            </div>
+          </div>
+
+          <div class="loadout-box" id="loadout-container"></div>
+
+          <div class="grid">
+            <article class="card">
+              <div class="card-top">
+                <span class="card-tag">Rotasi 3-Cat</span>
+                <span class="tier-badge">Tips</span>
+              </div>
+              <h3>Urutan Switch Efektif</h3>
+              <p>
+                Mulai tembakan dari <strong>Sniper</strong>, lanjut ke
+                <strong>Special (No Delay)</strong>, lalu tutup dengan
+                <strong>Back Up</strong> atau <strong>Primary</strong>.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-tag">Gadgets</span>
+                <span class="tier-badge tier-a">Wajib</span>
+              </div>
+              <h3>Dukungan Gadget Arena</h3>
+              <p>
+                Kombinasikan dengan gadget populer seperti
+                <strong>Jetpack</strong>, <strong>Denied!</strong>, atau
+                <strong>Invisible Bracelet</strong> sesuai mode permainan.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 PG3D Meta Hub. Dibuat dengan struktur HTML, CSS &amp; JS terpisah.</p>
+      </div>
+    </footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

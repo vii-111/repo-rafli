@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Usul Senjata | PG3D Meta Hub</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="../index.html" class="brand">
+          <span class="brand-cube" aria-hidden="true"></span>
+          PG3D META HUB
+        </a>
+
+        <nav>
+          <ul class="nav-links" id="nav-links">
+            <li><a href="../index.html">Tier Meta</a></li>
+            <li><a href="loadout.html">Loadout</a></li>
+            <li><a href="tentang.html">Mekanik &amp; Struktur</a></li>
+            <li><a href="kontak.html" class="active">Usul Senjata</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="btn-icon" id="theme-toggle">
+            Mode Terang
+          </button>
+          <button
+            type="button"
+            class="btn-icon menu-toggle"
+            id="menu-toggle"
+            aria-label="Buka menu navigasi"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <span class="badge">Komunitas PG3D</span>
+          <h1>Usulkan <span class="hero-highlight">Senjata Meta</span></h1>
+          <p>
+            Punya rekomendasi senjata baru setelah update balance terbaru? Kirim
+            usulannya lewat formulir di bawah ini.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <form class="form-card" id="contact-form">
+            <div class="form-group">
+              <label for="player-name">Nickname Player</label>
+              <input
+                type="text"
+                id="player-name"
+                name="playerName"
+                placeholder="Contoh: PixelRunner99"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="weapon-name">Nama Senjata</label>
+              <input
+                type="text"
+                id="weapon-name"
+                name="weaponName"
+                placeholder="Contoh: Anti-Champion Rifle"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="weapon-slot">Kategori Slot</label>
+              <select id="weapon-slot" name="weaponSlot">
+                <option value="Primary">Primary</option>
+                <option value="Back Up">Back Up</option>
+                <option value="Melee">Melee</option>
+                <option value="Special">Special</option>
+                <option value="Sniper">Sniper</option>
+                <option value="Heavy">Heavy</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="reason">Alasan Masuk Meta</label>
+              <textarea
+                id="reason"
+                name="reason"
+                rows="4"
+                placeholder="Jelaskan damage, tipe delay, atau sinergi 3-Cat Spam-nya..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kirim Rekomendasi</button>
+            <div class="alert-success" id="form-alert" role="status"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 PG3D Meta Hub. Dibuat dengan struktur HTML, CSS &amp; JS terpisah.</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>

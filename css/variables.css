@@ -1,0 +1,47 @@
+:root {
+  /* Mode Terang (Voxel Daylight) */
+  --bg-primary: #f1f5f9;
+  --bg-secondary: #ffffff;
+  --bg-elevated: #e2e8f0;
+  --bg-accent: #dbeafe;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --brand-primary: #2563eb;
+  --brand-hover: #1d4ed8;
+  --accent-gold: #d97706;
+  --accent-danger: #dc2626;
+  --accent-emerald: #059669;
+  --border-color: #cbd5e1;
+  --border-strong: #1e293b;
+  --success-bg: #dcfce7;
+  --success-text: #166534;
+
+  /* Gaya Voxel / Arcade Blocky */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --pixel-shadow: 4px 4px 0 var(--border-strong);
+  --pixel-shadow-hover: 6px 6px 0 var(--brand-primary);
+  --container-max: 1120px;
+  --transition: 0.2s ease;
+}
+
+[data-theme="dark"] {
+  /* Mode Gelap (PG3D Cyber Arena - Default) */
+  --bg-primary: #090d16;
+  --bg-secondary: #121a2b;
+  --bg-elevated: #1b263b;
+  --bg-accent: #172554;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --brand-primary: #38bdf8;
+  --brand-hover: #0ea5e9;
+  --accent-gold: #fbbf24;
+  --accent-danger: #fb7185;
+  --accent-emerald: #34d399;
+  --border-color: #28354f;
+  --border-strong: #020617;
+  --success-bg: #064e3b;
+  --success-text: #a7f3d0;
+}
